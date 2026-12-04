@@ -1,0 +1,207 @@
+{
+ "gbif_key": 2927305,
+ "accepted_name": "Lavandula angustifolia",
+ "family": "Lamiaceae",
+ "common_names": {
+  "it": [
+   "Lavanda vera"
+  ],
+  "en": [
+   "English lavender",
+   "Garden Lavender",
+   "Lavender",
+   "lavender",
+   "Common Lavender",
+   "English Lavendar"
+  ]
+ },
+ "synonyms": [
+  "Lavandula angustfolia",
+  "Lavandula delphinensis",
+  "Lavandula fragrans",
+  "Lavandula vera ligustica"
+ ],
+ "safety_tier": "basso",
+ "status": "auto",
+ "is_protected": false,
+ "content_license": "CC BY-SA 4.0",
+ "version": 1,
+ "generated_at": "2026-12-04T03:39:31.130Z",
+ "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+ "sources": [
+  {
+   "key": "S1",
+   "kind": "wikipedia",
+   "url": "https://it.wikipedia.org/wiki/Lavandula_angustifolia",
+   "title": "Lavandula angustifolia",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "key": "S2",
+   "kind": "wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lavandula_angustifolia",
+   "title": "Lavandula angustifolia",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "key": "S3",
+   "kind": "europepmc",
+   "url": "https://europepmc.org/article/MED/42771808",
+   "pmid": "42771808",
+   "title": "Phytochemical characterization and &lt;i&gt;in vitro&lt;/i&gt;, &lt;i&gt;in vivo&lt;/i&gt;, and &lt;i&gt;in silico&lt;/i&gt; evaluation of antihyperglycemic, antibacterial, and insecticidal activities and acute safety of decoctions of &lt;i&gt;Lavandula pedunculata&lt;/i&gt; (mill.) cav. and &lt;i&gt;Lavandula angustifolia&lt;/i&gt; Mill. from Ifrane, Morocco.",
+   "license": "abstract usato come input, non riprodotto"
+  },
+  {
+   "key": "S4",
+   "kind": "europepmc",
+   "url": "https://europepmc.org/article/MED/43101281",
+   "pmid": "43101281",
+   "title": "&lt;i&gt;Lavandula angustifolia&lt;/i&gt; essential oil nanoemulsion: physicochemical characterization, enhanced antimicrobial and antibiofilm activities, antioxidant and anticancer effects, and molecular insights.",
+   "license": "abstract usato come input, non riprodotto"
+  },
+  {
+   "key": "S5",
+   "kind": "europepmc",
+   "url": "https://europepmc.org/article/MED/40994458",
+   "pmid": "40994458",
+   "title": "A Comprehensive Review on Anxiolytic Effect of &lt;i&gt;Lavandula Angustifolia&lt;/i&gt; Mill. in Clinical Studies.",
+   "license": "abstract usato come input, non riprodotto"
+  },
+  {
+   "key": "S6",
+   "kind": "wikidata",
+   "url": "https://www.wikidata.org/wiki/Q42081",
+   "title": "Wikidata",
+   "license": "CC0"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Lavandula_angustifolia_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-087.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "author": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
+   "license": "Public domain",
+   "license_url": null,
+   "source_page": "https://commons.wikimedia.org/wiki/File:Lavandula_angustifolia_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-087.jpg"
+  }
+ ],
+ "auto_checks": {
+  "dropped": [
+   {
+    "path": "lookalikes[0].claim",
+    "err": "citazione_non_trovata",
+    "t": "Si distingue dalla lavanda latifoglia che possiede foglie più larghe"
+   }
+  ],
+  "red_flag": false
+ },
+ "content": {
+  "schema_version": 4,
+  "summary": {
+   "t": "Lavandula angustifolia",
+   "s": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6"
+   ]
+  },
+  "identification": {
+   "keys": [
+    {
+     "t": "Lavandula angustifolia",
+     "s": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6"
+     ]
+    }
+   ],
+   "habitat": {
+    "t": "macchie basse e garighe, terreni aridi e sassosi",
+    "s": [
+     "S1"
+    ]
+   },
+   "distribution": {
+    "t": "Steno-Mediterraneo Occidentale",
+    "s": [
+     "S1"
+    ]
+   },
+   "season": {
+    "flowering": null,
+    "harvest": null
+   }
+  },
+  "toxicity": {
+   "claims": [
+    {
+     "t": "Cytotoxicity evaluation revealed IC50 values of 162.2 µg mL-1 against MCF-7 breast cancer cells and 885.9 µg mL-1 against normal",
+     "s": [
+      "S4"
+     ]
+    }
+   ]
+  },
+  "warnings": [],
+  "therapeutic_and_medicinal": {
+   "active_principles": [
+    {
+     "t": "linalyl acetate e linalool",
+     "s": [
+      "S4"
+     ]
+    }
+   ],
+   "traditional_uses": [
+    {
+     "t": "antispasmodico, analgesico, ipotensivo, antisettico, antimicrobico e tonico",
+     "s": [
+      "S5"
+     ]
+    }
+   ],
+   "contraindications": [],
+   "interactions": [],
+   "preparations": [
+    {
+     "name": "olio essenziale",
+     "part": "fiori",
+     "claim": {
+      "t": "L'olio essenziale prodotto dai suoi fiori risulta estremamente versatile",
+      "s": [
+       "S1"
+      ]
+     }
+    }
+   ]
+  },
+  "culinary_uses": {
+   "edible_parts": [
+    {
+     "part": "fiori",
+     "season": null,
+     "claim": {
+      "t": "I fiori sono eduli e possono essere utilizzati per preparare dolci, biscotti o in risotti e gnocchi",
+      "s": [
+       "S1"
+      ]
+     }
+    }
+   ],
+   "flavor_profile": [],
+   "preparation_effects": [],
+   "pairings": []
+  },
+  "legal": {
+   "protection": null
+  },
+  "lookalikes": [],
+  "lookalikes_curated": []
+ }
+}

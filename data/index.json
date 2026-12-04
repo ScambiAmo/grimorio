@@ -1166,6 +1166,35 @@
   "at": "2026-10-09T00:34:09.015Z"
  },
  {
+  "slug": "lavandula-angustifolia",
+  "gbif_key": 2927305,
+  "name": "Lavandula angustifolia",
+  "family": "Lamiaceae",
+  "common_names": {
+   "it": [
+    "Lavanda vera"
+   ],
+   "en": [
+    "English lavender",
+    "Garden Lavender",
+    "Lavender",
+    "lavender",
+    "Common Lavender",
+    "English Lavendar"
+   ]
+  },
+  "synonyms": [
+   "Lavandula angustfolia",
+   "Lavandula delphinensis",
+   "Lavandula fragrans",
+   "Lavandula vera ligustica"
+  ],
+  "tier": "basso",
+  "status": "auto",
+  "protected": false,
+  "at": "2026-12-04T03:39:31.130Z"
+ },
+ {
   "slug": "malva-sylvestris",
   "gbif_key": 3152374,
   "name": "Malva sylvestris",
